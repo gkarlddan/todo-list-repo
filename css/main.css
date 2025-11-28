@@ -1,0 +1,167 @@
+.hidden {
+    display:none;
+}
+
+.box {
+   background-color: rgb(60, 98, 186);
+   border: 12px solid rgb(0, 74, 139);
+   padding: 20px;   
+   margin-top: 10px;
+   margin-bottom:10px;
+ }
+
+.list-con {
+    display:flex;
+    margin: 0 0 0 500px;
+}
+
+.list-header {
+    text-align: center;
+}
+
+/* List 1 */
+
+.list-box {
+  background-color: #888;  
+  width: 250px;
+  border: 5px solid #a6a6a6;
+  border-radius: 16px;
+  padding: 12px;
+  font-family: Arial, sans-serif;
+}
+
+.list-toggle {
+  position: absolute;
+  cursor: pointer;
+}
+
+.list-label {
+  color: rgb(69, 69, 69);
+  padding-left: 28px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.hidden-list {
+  margin-top: 10px;
+  padding-left: 20px;
+  display: none;
+  color: #343434;
+}
+
+.list-toggle:checked ~ .hidden-list {
+  display: block;
+}
+
+.list-toggle:disabled + .list-label {
+  color: #888;
+}
+
+.list-toggle:disabled + .list-label::before {
+  border-color: #aaa;
+}
+
+.item-check:checked + .item-text {
+    text-decoration: line-through;  
+    color: rgb(228, 228, 228);
+}
+
+/* List 2 */
+
+.list-box2 {
+  background-color: #b91d1d;  
+  width: 250px;
+  border: 5px solid #f86969;
+  border-radius: 16px;
+  padding: 12px;
+  font-family: Arial, sans-serif;   
+}
+
+.list-toggle2 {
+  position: absolute;
+  cursor: pointer;
+}
+
+.list-label2 {
+  padding-left: 28px;
+  cursor: pointer;
+  font-weight: bold;
+  color: rgb(121, 9, 9);
+}
+
+.hidden-list2 {
+  margin-top: 10px;
+  padding-left: 20px;
+  display: none;
+  color: #360000;
+}
+
+.list-toggle2:checked ~ .hidden-list2 {
+  display: block;
+}
+
+.list-toggle2:disabled + .list-label2 {
+  color: #888;
+}
+
+.list-toggle2:disabled + .list-label2::before {
+  border-color: #aaa;
+}
+
+.item-check2:checked + .item-text2 {
+    text-decoration: line-through;
+    color: rgb(255, 96, 96);
+}
+
+/* List 3 */
+
+.list-box3 {
+  background-color: #1db941;  
+  width: 250px;
+  border: 5px solid #69f888;
+  border-radius: 16px;
+  padding: 12px;
+  font-family: Arial, sans-serif;   
+}
+
+.list-toggle3 {
+  position: absolute;
+  cursor: pointer;
+}
+
+.list-label3 {
+  padding-left: 28px;
+  cursor: pointer;
+  font-weight: bold;
+  color: rgb(9, 121, 28);
+}
+
+.hidden-list3 {
+  margin-top: 10px;
+  padding-left: 20px;
+  display: none;
+  color: #003605;
+}
+
+.list-toggle3:checked ~ .hidden-list3 {
+  display: block;
+}
+
+.list-toggle3:disabled + .list-label3 {
+  color: #888;
+}
+
+.list-toggle3:disabled + .list-label3::before {
+  border-color: #aaa;
+}
+
+.item-check3:checked + .item-text3 {
+    text-decoration: line-through;
+    color: rgb(138, 255, 96);
+}
+
+/* Background Image */
+
+body { 
+    background-image: url(../images/blue-construction-paper.jpg);
+}
